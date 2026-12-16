@@ -1,0 +1,17 @@
+v-rising
+v-rising-windows
+v-rising-offline
+v-rising-tool
+v-rising-save-editor
+v-rising-config-editor
+v-rising-profile-manager
+v-rising-save-editor-windows
+v-rising-blood-editor
+v-rising-resource-editor
+v-rising-castle-data
+v-rising-backups
+v-rising-saved-profiles
+v-rising-quick-restore
+rising
+save
+editor

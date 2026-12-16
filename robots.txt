@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohmrollerdawn.github.io/v-rising-save-editor/sitemap.xml
